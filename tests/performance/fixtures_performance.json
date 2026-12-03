@@ -1,0 +1,18 @@
+{
+    "normal": [
+        "https://www.google.com",
+        "https://github.com",
+        "http://example.com/about",
+        "https://fr.wikipedia.org/wiki/Phishing"
+    ],
+    "suspicious": [
+        "http://secure-login.paypal-update-account.com.invalid/verify?token=123",
+        "http://192.168.1.1/admin/login.php",
+        "https://tinyurl.com/a8f9ds"
+    ],
+    "malformed": [
+        "not_a_url",
+        "http://",
+        "a"
+    ]
+}

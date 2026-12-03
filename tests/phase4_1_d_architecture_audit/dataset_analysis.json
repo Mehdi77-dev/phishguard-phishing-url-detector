@@ -1,0 +1,34 @@
+{
+    "development_train": {
+        "dataset": "development_train.csv",
+        "total_urls": 405756,
+        "bare_domains_count": 42177,
+        "path_urls_count": 363579,
+        "bare_domains": {
+            "phishing_count": 7144,
+            "safe_count": 35033,
+            "phishing_percentage": 0.16938141641178842
+        },
+        "path_urls": {
+            "phishing_count": 84295,
+            "safe_count": 279284,
+            "phishing_percentage": 0.2318478239942351
+        }
+    },
+    "final_test": {
+        "dataset": "final_test.csv",
+        "total_urls": 101440,
+        "bare_domains_count": 10761,
+        "path_urls_count": 90679,
+        "bare_domains": {
+            "phishing_count": 1841,
+            "safe_count": 8920,
+            "phishing_percentage": 0.1710807545767122
+        },
+        "path_urls": {
+            "phishing_count": 21019,
+            "safe_count": 69660,
+            "phishing_percentage": 0.23179567485305308
+        }
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "phase": "3.10.8-G",
+    "model": "C2 Hybrid",
+    "architecture_frozen_from": "Phase 3.10.8-F",
+    "training_dataset": "development_train.csv",
+    "raw_rows": 405756,
+    "mixed_label_rows_removed_in_memory": 2,
+    "final_training_rows": 405754,
+    "final_test_used": "NO",
+    "threshold": 0.5,
+    "hyperparameter_optimization": "NO",
+    "threshold_optimization": "NO",
+    "random_state": 42,
+    "timestamp": 1788734933.452325,
+    "python_version": "3.11.9",
+    "scikit_learn_version": "1.7.2",
+    "numpy_version": "2.2.3",
+    "joblib_version": "1.5.2",
+    "platform": "Windows-10-10.0.26100-SP0",
+    "training_dataset_hash": "280823e46bf174fae6dd52ba983d82826c7d78bbc0db991c27c6f9b0f70a59da"
+}

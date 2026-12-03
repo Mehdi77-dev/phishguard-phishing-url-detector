@@ -1,0 +1,219 @@
+[
+    {
+        "url": "https://www.github.com/torvalds/linux",
+        "data": {
+            "threat_level": "CRITICAL",
+            "attack_vector": "Phishing Attempt",
+            "executive_summary": "Menace complexe d\u00e9tect\u00e9e par l'analyse comportementale (Mockup).",
+            "recommended_action": "BLOCK_AND_ALERT",
+            "probability": 1.0,
+            "latency_sec": 0.72,
+            "entropy_score": 0.9931,
+            "mlops_metrics": {
+                "phishing_probability": 1.0,
+                "latency_seconds": 0.72
+            }
+        }
+    },
+    {
+        "url": "https://aws.amazon.com/fr/",
+        "data": {
+            "threat_level": "CRITICAL",
+            "attack_vector": "Phishing Attempt",
+            "executive_summary": "Menace complexe d\u00e9tect\u00e9e par l'analyse comportementale (Mockup).",
+            "recommended_action": "BLOCK_AND_ALERT",
+            "probability": 1.0,
+            "latency_sec": 0.13,
+            "entropy_score": 0.8896,
+            "mlops_metrics": {
+                "phishing_probability": 1.0,
+                "latency_seconds": 0.13
+            }
+        }
+    },
+    {
+        "url": "https://developer.mozilla.org/fr/",
+        "data": {
+            "threat_level": "CRITICAL",
+            "attack_vector": "Phishing Attempt",
+            "executive_summary": "Menace complexe d\u00e9tect\u00e9e par l'analyse comportementale (Mockup).",
+            "recommended_action": "BLOCK_AND_ALERT",
+            "probability": 1.0,
+            "latency_sec": 0.12,
+            "entropy_score": 0.9404,
+            "mlops_metrics": {
+                "phishing_probability": 1.0,
+                "latency_seconds": 0.12
+            }
+        }
+    },
+    {
+        "url": "https://www.linkedin.com/feed/",
+        "data": {
+            "threat_level": "CRITICAL",
+            "attack_vector": "Phishing Attempt",
+            "executive_summary": "Menace complexe d\u00e9tect\u00e9e par l'analyse comportementale (Mockup).",
+            "recommended_action": "BLOCK_AND_ALERT",
+            "probability": 1.0,
+            "latency_sec": 0.09,
+            "entropy_score": 0.9279,
+            "mlops_metrics": {
+                "phishing_probability": 1.0,
+                "latency_seconds": 0.09
+            }
+        }
+    },
+    {
+        "url": "https://www.microsoft.com/fr-fr/security",
+        "data": {
+            "threat_level": "CRITICAL",
+            "attack_vector": "Phishing Attempt",
+            "executive_summary": "Menace complexe d\u00e9tect\u00e9e par l'analyse comportementale (Mockup).",
+            "recommended_action": "BLOCK_AND_ALERT",
+            "probability": 1.0,
+            "latency_sec": 0.11,
+            "entropy_score": 0.925,
+            "mlops_metrics": {
+                "phishing_probability": 1.0,
+                "latency_seconds": 0.11
+            }
+        }
+    },
+    {
+        "url": "http://www.chu-marrakech.ma",
+        "data": {
+            "threat_level": "SAFE",
+            "attack_vector": "None",
+            "executive_summary": "Validation rapide par TabNet. Le domaine est math\u00e9matiquement sain.",
+            "recommended_action": "ALLOW",
+            "probability": 6.188232509884983e-05,
+            "latency_sec": 0.12,
+            "entropy_score": 0.8796,
+            "mlops_metrics": {
+                "phishing_probability": 0.0001,
+                "latency_seconds": 0.12
+            }
+        }
+    },
+    {
+        "url": "http://192.168.1.25/admin/login.php",
+        "data": {
+            "threat_level": "INVALID",
+            "attack_vector": "SSRF Attempt",
+            "executive_summary": "Tentative de Server-Side Request Forgery vers une adresse locale ou priv\u00e9e.",
+            "recommended_action": "REJECT"
+        }
+    },
+    {
+        "url": "https://bit.ly/3kXyZ9a",
+        "data": {
+            "threat_level": "CRITICAL",
+            "attack_vector": "Phishing Attempt",
+            "executive_summary": "Menace complexe d\u00e9tect\u00e9e par l'analyse comportementale (Mockup).",
+            "recommended_action": "BLOCK_AND_ALERT",
+            "probability": 1.0,
+            "latency_sec": 0.13,
+            "entropy_score": 0.9154,
+            "mlops_metrics": {
+                "phishing_probability": 1.0,
+                "latency_seconds": 0.13
+            }
+        }
+    },
+    {
+        "url": "http://free-streaming-movies-now.xyz",
+        "data": {
+            "threat_level": "SAFE",
+            "attack_vector": "None",
+            "executive_summary": "Validation rapide par TabNet. Le domaine est math\u00e9matiquement sain.",
+            "recommended_action": "ALLOW",
+            "probability": 0.00013307695917319506,
+            "latency_sec": 0.28,
+            "entropy_score": 0.9988,
+            "mlops_metrics": {
+                "phishing_probability": 0.0001,
+                "latency_seconds": 0.28
+            }
+        }
+    },
+    {
+        "url": "https://test.herokuapp.com/auth",
+        "data": {
+            "threat_level": "CRITICAL",
+            "attack_vector": "Phishing Attempt",
+            "executive_summary": "Menace complexe d\u00e9tect\u00e9e par l'analyse comportementale (Mockup).",
+            "recommended_action": "BLOCK_AND_ALERT",
+            "probability": 1.0,
+            "latency_sec": 0.11,
+            "entropy_score": 0.868,
+            "mlops_metrics": {
+                "phishing_probability": 1.0,
+                "latency_seconds": 0.11
+            }
+        }
+    },
+    {
+        "url": "https://secure-login-paypal.com-auth-update.info/sign-in",
+        "data": {
+            "threat_level": "CRITICAL",
+            "attack_vector": "Phishing Attempt",
+            "executive_summary": "Menace complexe d\u00e9tect\u00e9e par l'analyse comportementale (Mockup).",
+            "recommended_action": "BLOCK_AND_ALERT",
+            "probability": 0.9997267127037048,
+            "latency_sec": 0.15,
+            "entropy_score": 0.996,
+            "mlops_metrics": {
+                "phishing_probability": 0.9997,
+                "latency_seconds": 0.15
+            }
+        }
+    },
+    {
+        "url": "http://www.netflix-account-verify-support.com",
+        "data": {
+            "threat_level": "SAFE",
+            "attack_vector": "None",
+            "executive_summary": "Validation rapide par TabNet. Le domaine est math\u00e9matiquement sain.",
+            "recommended_action": "ALLOW",
+            "probability": 3.916441528417636e-06,
+            "latency_sec": 0.22,
+            "entropy_score": 1.0,
+            "mlops_metrics": {
+                "phishing_probability": 0.0,
+                "latency_seconds": 0.22
+            }
+        }
+    },
+    {
+        "url": "http://apple-id-recovery-alert.net/validate",
+        "data": {
+            "threat_level": "SAFE",
+            "attack_vector": "None",
+            "executive_summary": "Validation rapide par TabNet. Le domaine est math\u00e9matiquement sain.",
+            "recommended_action": "ALLOW",
+            "probability": 1.5830873962840997e-05,
+            "latency_sec": 1.12,
+            "entropy_score": 0.911,
+            "mlops_metrics": {
+                "phishing_probability": 0.0,
+                "latency_seconds": 1.12
+            }
+        }
+    },
+    {
+        "url": "https://www.g00gle.com/security-check-urgent",
+        "data": {
+            "threat_level": "SAFE",
+            "attack_vector": "None",
+            "executive_summary": "Validation rapide par TabNet. Le domaine est math\u00e9matiquement sain.",
+            "recommended_action": "ALLOW",
+            "probability": 0.18766984343528748,
+            "latency_sec": 0.11,
+            "entropy_score": 0.9934,
+            "mlops_metrics": {
+                "phishing_probability": 0.1877,
+                "latency_seconds": 0.11
+            }
+        }
+    }
+]

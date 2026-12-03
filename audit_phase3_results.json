@@ -1,0 +1,62 @@
+{
+  "dev_exists": true,
+  "dev_loaded": true,
+  "dev_rows": 405756,
+  "dev_cols": [
+    "URL",
+    "url_length",
+    "has_at_symbol",
+    "having_IP_Address",
+    "Shortining_Service",
+    "Prefix_Suffix",
+    "is_https",
+    "Entropy_Score",
+    "Sub_Domains",
+    "Suspicious_Words",
+    "Label"
+  ],
+  "dev_req_cols_exist": true,
+  "dev_feature_order_match": true,
+  "dev_nans": 0,
+  "dev_infs": 0,
+  "dev_labels": [
+    "good",
+    "bad"
+  ],
+  "tommy_count": 2,
+  "clean_rows_removed": 2,
+  "clean_tommy_count": 0,
+  "clean_labels": [
+    "good",
+    "bad"
+  ],
+  "clean_class_counts": {
+    "good": 314316,
+    "bad": 91438
+  },
+  "clean_class_props": {
+    "good": 0.774646707118106,
+    "bad": 0.22535329288189396
+  },
+  "test_exists": true,
+  "test_loaded": true,
+  "test_cols": [
+    "URL",
+    "url_length",
+    "has_at_symbol",
+    "having_IP_Address",
+    "Shortining_Service",
+    "Prefix_Suffix",
+    "is_https",
+    "Entropy_Score",
+    "Sub_Domains",
+    "Suspicious_Words",
+    "Label"
+  ],
+  "test_schema_match": true,
+  "test_feature_cols_match": true,
+  "test_has_label": true,
+  "test_has_url": true,
+  "test_nans": 0,
+  "test_infs": 0
+}

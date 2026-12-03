@@ -1,0 +1,93 @@
+{
+  "dev_rows": 405756,
+  "test_rows": 101440,
+  "num_features": 9,
+  "feature_order": [
+    "url_length",
+    "has_at_symbol",
+    "having_IP_Address",
+    "Shortining_Service",
+    "Prefix_Suffix",
+    "is_https",
+    "Entropy_Score",
+    "Sub_Domains",
+    "Suspicious_Words"
+  ],
+  "dev_missing": {
+    "url_length": 0,
+    "has_at_symbol": 0,
+    "having_IP_Address": 0,
+    "Shortining_Service": 0,
+    "Prefix_Suffix": 0,
+    "is_https": 0,
+    "Entropy_Score": 0,
+    "Sub_Domains": 0,
+    "Suspicious_Words": 0
+  },
+  "test_missing": {
+    "url_length": 0,
+    "has_at_symbol": 0,
+    "having_IP_Address": 0,
+    "Shortining_Service": 0,
+    "Prefix_Suffix": 0,
+    "is_https": 0,
+    "Entropy_Score": 0,
+    "Sub_Domains": 0,
+    "Suspicious_Words": 0
+  },
+  "dev_min": {
+    "url_length": 1.0,
+    "has_at_symbol": -1.0,
+    "having_IP_Address": -1.0,
+    "Shortining_Service": -1.0,
+    "Prefix_Suffix": -1.0,
+    "is_https": -1.0,
+    "Entropy_Score": 0.0,
+    "Sub_Domains": -1.0,
+    "Suspicious_Words": -1.0
+  },
+  "dev_max": {
+    "url_length": 2307.0,
+    "has_at_symbol": 1.0,
+    "having_IP_Address": 1.0,
+    "Shortining_Service": 1.0,
+    "Prefix_Suffix": 1.0,
+    "is_https": 1.0,
+    "Entropy_Score": 7.5041,
+    "Sub_Domains": 1.0,
+    "Suspicious_Words": 1.0
+  },
+  "dev_unique": {
+    "url_length": 575,
+    "has_at_symbol": 2,
+    "having_IP_Address": 2,
+    "Shortining_Service": 2,
+    "Prefix_Suffix": 2,
+    "is_https": 2,
+    "Entropy_Score": 19046,
+    "Sub_Domains": 2,
+    "Suspicious_Words": 2
+  },
+  "dev_dtypes": {
+    "url_length": "int64",
+    "has_at_symbol": "int64",
+    "having_IP_Address": "int64",
+    "Shortining_Service": "int64",
+    "Prefix_Suffix": "int64",
+    "is_https": "int64",
+    "Entropy_Score": "float64",
+    "Sub_Domains": "int64",
+    "Suspicious_Words": "int64"
+  },
+  "test_dtypes": {
+    "url_length": "int64",
+    "has_at_symbol": "int64",
+    "having_IP_Address": "int64",
+    "Shortining_Service": "int64",
+    "Prefix_Suffix": "int64",
+    "is_https": "int64",
+    "Entropy_Score": "float64",
+    "Sub_Domains": "int64",
+    "Suspicious_Words": "int64"
+  }
+}

@@ -1,0 +1,16 @@
+{
+    "version": "1.0",
+    "description": "Explicit trusted root domains used only for root-domain static trust interception",
+    "domains": [
+        "google.com",
+        "microsoft.com",
+        "github.com",
+        "apple.com",
+        "amazon.com",
+        "wikipedia.org",
+        "youtube.com",
+        "bing.com",
+        "linkedin.com",
+        "facebook.com"
+    ]
+}

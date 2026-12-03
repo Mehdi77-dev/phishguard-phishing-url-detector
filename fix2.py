@@ -1,0 +1,5 @@
+﻿content=open('phishguard-dashboard/src/App.jsx', encoding='utf-8').read()
+content=content.replace('â†’', '→')
+content=content.replace('âœ“', '✓')
+content=content.replace('â–\xa0', '■')
+open('phishguard-dashboard/src/App.jsx', 'w', encoding='utf-8').write(content)

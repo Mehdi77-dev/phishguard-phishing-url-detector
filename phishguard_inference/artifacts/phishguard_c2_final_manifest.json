@@ -1,0 +1,17 @@
+{
+    "model_filename": "phishguard_c2_final.joblib",
+    "model_sha256": "62ce3fdfb0a87b987396774d4cfe69fabf3370bb8c44cb1132874aafaf97ab78",
+    "feature_schema_sha256": "4f25952ba241fa7a4a0c1f6c0ecbd2a0935ee63cd41b557bcca92e43fd90d45c",
+    "training_metadata_sha256": "f5dd2dd521c95569ba9cb08d23e7bacc2af8b7dd97c7e1545cd2b5ba824b66cc",
+    "development_train_sha256_before": "280823e46bf174fae6dd52ba983d82826c7d78bbc0db991c27c6f9b0f70a59da",
+    "development_train_sha256_after": "280823e46bf174fae6dd52ba983d82826c7d78bbc0db991c27c6f9b0f70a59da",
+    "training_row_count_raw": 405756,
+    "mixed_label_removal_count": 2,
+    "final_training_row_count": 405754,
+    "model_architecture": "C2 Hybrid",
+    "threshold": 0.5,
+    "random_seed": 42,
+    "b4_transform_version": "phase_3_10_8_b.url_transformations.transform_b4",
+    "b4_source_hash": "1f13898b2c128ddedc8ba0c67b5ac0c060a0bf12a00d22a5f9bc99ed3e76d630",
+    "creation_timestamp": 1788734941.562963
+}

@@ -1,0 +1,72 @@
+[
+    {
+        "url": "https://react.dev/learn",
+        "level": "SAFE",
+        "prob": 0.0
+    },
+    {
+        "url": "http://emsi-marrakech.ma-portal-update.com/login",
+        "level": "CRITICAL",
+        "prob": 0.9999962479628266
+    },
+    {
+        "url": "https://www.ufc.com/rankings",
+        "level": "SAFE",
+        "prob": 0.0
+    },
+    {
+        "url": "http://free-bjj-instructionals.net/download",
+        "level": "CRITICAL",
+        "prob": 0.9999618815199938
+    },
+    {
+        "url": "https://tailwindcss.com/docs",
+        "level": "SAFE",
+        "prob": 0.0
+    },
+    {
+        "url": "https://pypi.org/project/xgboost/",
+        "level": "SAFE",
+        "prob": 0.0
+    },
+    {
+        "url": "http://secure-meta-ads-manager.xyz/verify",
+        "level": "CRITICAL",
+        "prob": 0.9999938437549645
+    },
+    {
+        "url": "https://www.kaggle.com/datasets",
+        "level": "SAFE",
+        "prob": 0.0
+    },
+    {
+        "url": "http://netflix-billing-update-urgent.net",
+        "level": "CRITICAL",
+        "prob": 0.9999980929578669
+    },
+    {
+        "url": "https://github.com/facebook/react",
+        "level": "SAFE",
+        "prob": 0.0
+    },
+    {
+        "url": "http://maroc-telecom-facture-impayee.com",
+        "level": "CRITICAL",
+        "prob": 0.9999798988719704
+    },
+    {
+        "url": "https://pytorch.org/tutorials/",
+        "level": "SAFE",
+        "prob": 0.0
+    },
+    {
+        "url": "http://paypal-resolution-center.info-limit.com",
+        "level": "CRITICAL",
+        "prob": 0.9999955708276502
+    },
+    {
+        "url": "https://stackoverflow.com/questions",
+        "level": "SAFE",
+        "prob": 0.0
+    }
+]

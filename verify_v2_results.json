@@ -1,0 +1,56 @@
+{
+  "dev_exists": true,
+  "test_exists": true,
+  "dev_loaded": true,
+  "test_loaded": true,
+  "dev_rows": 405756,
+  "test_rows": 101440,
+  "dev_cols": [
+    "URL",
+    "url_length",
+    "has_at_symbol",
+    "having_IP_Address",
+    "Shortining_Service",
+    "Prefix_Suffix",
+    "is_https",
+    "Entropy_Score",
+    "Sub_Domains",
+    "Suspicious_Words",
+    "Label"
+  ],
+  "test_cols": [
+    "URL",
+    "url_length",
+    "has_at_symbol",
+    "having_IP_Address",
+    "Shortining_Service",
+    "Prefix_Suffix",
+    "is_https",
+    "Entropy_Score",
+    "Sub_Domains",
+    "Suspicious_Words",
+    "Label"
+  ],
+  "cols_match": true,
+  "feature_match": true,
+  "url_not_feature": true,
+  "label_not_feature": true,
+  "dev_nans": 0,
+  "test_nans": 0,
+  "dev_infs": 0,
+  "test_infs": 0,
+  "dev_labels": [
+    "good",
+    "bad"
+  ],
+  "test_labels": [
+    "good",
+    "bad"
+  ],
+  "conflicting_dev_count": 2,
+  "conflicting_dev_labels": [
+    "good",
+    "bad"
+  ],
+  "conflicting_test_count": 0
+}

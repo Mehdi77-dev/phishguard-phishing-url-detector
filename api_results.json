@@ -1,0 +1,341 @@
+{
+  "SAFE_1": {
+    "url": "google.com",
+    "status": 200,
+    "data": {
+      "threat_level": "SAFE",
+      "recommended_action": "ALLOW",
+      "attack_vector": "None",
+      "malware_probability": null,
+      "latency_sec": null,
+      "executive_summary": "The URL matched an explicit trusted root-domain rule. The frozen ML model was not invoked.",
+      "top_features": [],
+      "symbolic_rules": {},
+      "internal": {
+        "decision_source": "STATIC_TRUST_LAYER",
+        "ml_model_invoked": false
+      }
+    }
+  },
+  "SAFE_2": {
+    "url": "microsoft.com",
+    "status": 200,
+    "data": {
+      "threat_level": "SAFE",
+      "recommended_action": "ALLOW",
+      "attack_vector": "None",
+      "malware_probability": null,
+      "latency_sec": null,
+      "executive_summary": "The URL matched an explicit trusted root-domain rule. The frozen ML model was not invoked.",
+      "top_features": [],
+      "symbolic_rules": {},
+      "internal": {
+        "decision_source": "STATIC_TRUST_LAYER",
+        "ml_model_invoked": false
+      }
+    }
+  },
+  "SAFE_3": {
+    "url": "wikipedia.org",
+    "status": 200,
+    "data": {
+      "threat_level": "SAFE",
+      "recommended_action": "ALLOW",
+      "attack_vector": "None",
+      "malware_probability": null,
+      "latency_sec": null,
+      "executive_summary": "The URL matched an explicit trusted root-domain rule. The frozen ML model was not invoked.",
+      "top_features": [],
+      "symbolic_rules": {},
+      "internal": {
+        "decision_source": "STATIC_TRUST_LAYER",
+        "ml_model_invoked": false
+      }
+    }
+  },
+  "WARNING_1": {
+    "url": "example.com/account-review",
+    "status": 200,
+    "data": {
+      "threat_level": "WARNING",
+      "attack_vector": "Phishing Lexical",
+      "executive_summary": "The path '/account-review' is a typical phishing lure, suggesting a fake account management page.",
+      "recommended_action": "FLAGGED",
+      "malware_probability": 0.6920289846666043,
+      "latency_sec": 0.91,
+      "top_features": [],
+      "symbolic_rules": {
+        "ssl_certificate": "Missing/HTTP",
+        "ip_geolocation": "Standard Routing",
+        "domain_reputation": "Unknown",
+        "content_obfuscation": "Clean",
+        "redirect_chain": "Direct"
+      },
+      "internal": {
+        "ml_prediction": "PHISHING",
+        "confidence_state": "HIGH_CONFIDENCE",
+        "runtime_verification_status": "SKIPPED",
+        "runtime_evidence": {
+          "status": "SKIPPED",
+          "dns": null,
+          "rdap": null
+        },
+        "final_decision": "PHISHING",
+        "decision_source": "ML_MODEL",
+        "ml_model_invoked": true
+      }
+    }
+  },
+  "WARNING_2": {
+    "url": "example.com/security-check",
+    "status": 200,
+    "data": {
+      "threat_level": "CRITICAL",
+      "attack_vector": "Phishing Lexical",
+      "executive_summary": "The URL contains a hyphen and the term \"security-check\", which can be used to mimic legitimate security pages, raising suspicion.",
+      "recommended_action": "BLOCK_AND_ALERT",
+      "malware_probability": 0.7581383713209557,
+      "latency_sec": 0.021,
+      "top_features": [],
+      "symbolic_rules": {
+        "ssl_certificate": "Missing/HTTP",
+        "ip_geolocation": "Standard Routing",
+        "domain_reputation": "Unknown",
+        "content_obfuscation": "Clean",
+        "redirect_chain": "Direct"
+      },
+      "internal": {
+        "ml_prediction": "PHISHING",
+        "confidence_state": "HIGH_CONFIDENCE",
+        "runtime_verification_status": "SKIPPED",
+        "runtime_evidence": {
+          "status": "SKIPPED",
+          "dns": null,
+          "rdap": null
+        },
+        "final_decision": "PHISHING",
+        "decision_source": "ML_MODEL",
+        "ml_model_invoked": true
+      }
+    }
+  },
+  "WARNING_3": {
+    "url": "example.com/update-profile",
+    "status": 200,
+    "data": {
+      "threat_level": "WARNING",
+      "attack_vector": "Phishing Lexical",
+      "executive_summary": "The URL contains a hyphenated path 'update-profile', a pattern often seen in phishing attempts targeting user credentials.",
+      "recommended_action": "FLAGGED",
+      "malware_probability": 0.7290809331268235,
+      "latency_sec": 0.013,
+      "top_features": [],
+      "symbolic_rules": {
+        "ssl_certificate": "Missing/HTTP",
+        "ip_geolocation": "Standard Routing",
+        "domain_reputation": "Unknown",
+        "content_obfuscation": "Clean",
+        "redirect_chain": "Direct"
+      },
+      "internal": {
+        "ml_prediction": "PHISHING",
+        "confidence_state": "HIGH_CONFIDENCE",
+        "runtime_verification_status": "SKIPPED",
+        "runtime_evidence": {
+          "status": "SKIPPED",
+          "dns": null,
+          "rdap": null
+        },
+        "final_decision": "PHISHING",
+        "decision_source": "ML_MODEL",
+        "ml_model_invoked": true
+      }
+    }
+  },
+  "CRITICAL_1": {
+    "url": "secure-login-update.example/verify-account",
+    "status": 200,
+    "data": {
+      "threat_level": "CRITICAL",
+      "attack_vector": "Phishing Lexical",
+      "executive_summary": "The URL uses a subdomain with multiple hyphens and a path that mimics a login verification, a common pattern in phishing attempts.",
+      "recommended_action": "BLOCK_AND_ALERT",
+      "malware_probability": 0.9933341096906997,
+      "latency_sec": 0.009,
+      "top_features": [],
+      "symbolic_rules": {
+        "ssl_certificate": "Missing/HTTP",
+        "ip_geolocation": "Standard Routing",
+        "domain_reputation": "Unknown",
+        "content_obfuscation": "Clean",
+        "redirect_chain": "Direct"
+      },
+      "internal": {
+        "ml_prediction": "PHISHING",
+        "confidence_state": "HIGH_CONFIDENCE",
+        "runtime_verification_status": "SKIPPED",
+        "runtime_evidence": {
+          "status": "SKIPPED",
+          "dns": null,
+          "rdap": null
+        },
+        "final_decision": "PHISHING",
+        "decision_source": "ML_MODEL",
+        "ml_model_invoked": true
+      }
+    }
+  },
+  "CRITICAL_2": {
+    "url": "account-verification.example/login/confirm",
+    "status": 200,
+    "data": {
+      "threat_level": "CRITICAL",
+      "attack_vector": "Phishing Lexical",
+      "executive_summary": "The URL uses the generic domain \"example\"\u2014a domain often employed in test or phishing contexts\u2014and the path \"account-verification\" mimics a legitimate login flow, which can raise suspicion based on lexical patterns.",
+      "recommended_action": "BLOCK_AND_ALERT",
+      "malware_probability": 0.9999457182652154,
+      "latency_sec": 0.004,
+      "top_features": [],
+      "symbolic_rules": {
+        "ssl_certificate": "Missing/HTTP",
+        "ip_geolocation": "Standard Routing",
+        "domain_reputation": "Unknown",
+        "content_obfuscation": "Clean",
+        "redirect_chain": "Direct"
+      },
+      "internal": {
+        "ml_prediction": "PHISHING",
+        "confidence_state": "HIGH_CONFIDENCE",
+        "runtime_verification_status": "SKIPPED",
+        "runtime_evidence": {
+          "status": "SKIPPED",
+          "dns": null,
+          "rdap": null
+        },
+        "final_decision": "PHISHING",
+        "decision_source": "ML_MODEL",
+        "ml_model_invoked": true
+      }
+    }
+  },
+  "CRITICAL_3": {
+    "url": "security-alert.example/verify/credentials",
+    "status": 200,
+    "data": {
+      "threat_level": "CRITICAL",
+      "attack_vector": "Phishing Lexical",
+      "executive_summary": "The URL contains the words \"verify\" and \"credentials\", which are commonly used in phishing attempts, and the domain name \"security-alert.example\" includes a hyphenated phrase that mimics legitimate security notifications.",
+      "recommended_action": "BLOCK_AND_ALERT",
+      "malware_probability": 0.9924402279358882,
+      "latency_sec": 0.006,
+      "top_features": [],
+      "symbolic_rules": {
+        "ssl_certificate": "Missing/HTTP",
+        "ip_geolocation": "Standard Routing",
+        "domain_reputation": "Unknown",
+        "content_obfuscation": "Clean",
+        "redirect_chain": "Direct"
+      },
+      "internal": {
+        "ml_prediction": "PHISHING",
+        "confidence_state": "HIGH_CONFIDENCE",
+        "runtime_verification_status": "SKIPPED",
+        "runtime_evidence": {
+          "status": "SKIPPED",
+          "dns": null,
+          "rdap": null
+        },
+        "final_decision": "PHISHING",
+        "decision_source": "ML_MODEL",
+        "ml_model_invoked": true
+      }
+    }
+  },
+  "SEC_1": {
+    "url": "127.0.0.1",
+    "status": 400,
+    "data": {
+      "detail": "INVALID_INPUT: Malformed or SSRF Attempt"
+    }
+  },
+  "SEC_2": {
+    "url": "localhost",
+    "status": 400,
+    "data": {
+      "detail": "INVALID_INPUT: Malformed or SSRF Attempt"
+    }
+  },
+  "SEC_3": {
+    "url": "google.com.attacker.com",
+    "status": 200,
+    "data": {
+      "threat_level": "CRITICAL",
+      "attack_vector": "Phishing Lexical",
+      "executive_summary": "The URL google.com.attacker.com embeds the legitimate domain google.com within a longer domain, a common tactic to deceive users into believing the site is trustworthy. This lexical structure raises suspicion of phishing activity.",
+      "recommended_action": "BLOCK_AND_ALERT",
+      "malware_probability": 0.8658569957336499,
+      "latency_sec": 0.087,
+      "top_features": [],
+      "symbolic_rules": {
+        "ssl_certificate": "Missing/HTTP",
+        "ip_geolocation": "Standard Routing",
+        "domain_reputation": "Unknown",
+        "content_obfuscation": "Clean",
+        "redirect_chain": "Direct"
+      },
+      "internal": {
+        "ml_prediction": "PHISHING",
+        "confidence_state": "HIGH_CONFIDENCE",
+        "runtime_verification_status": "SKIPPED",
+        "runtime_evidence": {
+          "status": "SKIPPED",
+          "dns": null,
+          "rdap": null
+        },
+        "final_decision": "PHISHING",
+        "decision_source": "ML_MODEL",
+        "ml_model_invoked": true
+      }
+    }
+  },
+  "SEC_4": {
+    "url": "google.com@attacker.com",
+    "status": 200,
+    "data": {
+      "threat_level": "CRITICAL",
+      "attack_vector": "Phishing Lexical",
+      "executive_summary": "The URL contains an '@' symbol, which is uncommon in legitimate URLs and often used to embed a secondary domain, indicating a potential phishing attempt. The domain after the '@' (attacker.com) does not match the visible domain (google.com), raising suspicion.",
+      "recommended_action": "BLOCK_AND_ALERT",
+      "malware_probability": 0.9857292448511321,
+      "latency_sec": 0.09,
+      "top_features": [],
+      "symbolic_rules": {
+        "ssl_certificate": "Missing/HTTP",
+        "ip_geolocation": "Standard Routing",
+        "domain_reputation": "Unknown",
+        "content_obfuscation": "Clean",
+        "redirect_chain": "Direct"
+      },
+      "internal": {
+        "ml_prediction": "PHISHING",
+        "confidence_state": "HIGH_CONFIDENCE",
+        "runtime_verification_status": "SKIPPED",
+        "runtime_evidence": {
+          "status": "SKIPPED",
+          "dns": null,
+          "rdap": null
+        },
+        "final_decision": "PHISHING",
+        "decision_source": "ML_MODEL",
+        "ml_model_invoked": true
+      }
+    }
+  },
+  "SEC_5": {
+    "url": "google.com:8080",
+    "status": 400,
+    "data": {
+      "detail": "INVALID_INPUT: Malformed or SSRF Attempt"
+    }
+  }
+}

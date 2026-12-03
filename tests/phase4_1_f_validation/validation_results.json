@@ -1,0 +1,315 @@
+{
+  "security_validation": {
+    "passed": 5,
+    "failed": 0,
+    "tests": [
+      {
+        "url": "127.0.0.1",
+        "status": 400,
+        "decision_source": null,
+        "ml_invoked": null,
+        "latency": 0.2543456554412842,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "localhost",
+        "status": 400,
+        "decision_source": null,
+        "ml_invoked": null,
+        "latency": 0.05870842933654785,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "http://localhost",
+        "status": 400,
+        "decision_source": null,
+        "ml_invoked": null,
+        "latency": 0.05900907516479492,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "http://127.0.0.1",
+        "status": 400,
+        "decision_source": null,
+        "ml_invoked": null,
+        "latency": 0.056639671325683594,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "http://[::1]",
+        "status": 400,
+        "decision_source": null,
+        "ml_invoked": null,
+        "latency": 0.05966830253601074,
+        "passed": true,
+        "errors": []
+      }
+    ]
+  },
+  "static_trust_positive": {
+    "passed": 15,
+    "failed": 0,
+    "tests": [
+      {
+        "url": "google.com",
+        "status": 200,
+        "decision_source": "STATIC_TRUST_LAYER",
+        "ml_invoked": false,
+        "latency": 0.05999493598937988,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "https://google.com",
+        "status": 200,
+        "decision_source": "STATIC_TRUST_LAYER",
+        "ml_invoked": false,
+        "latency": 0.059311628341674805,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "https://www.google.com",
+        "status": 200,
+        "decision_source": "STATIC_TRUST_LAYER",
+        "ml_invoked": false,
+        "latency": 0.06101417541503906,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "microsoft.com",
+        "status": 200,
+        "decision_source": "STATIC_TRUST_LAYER",
+        "ml_invoked": false,
+        "latency": 0.06097745895385742,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "https://microsoft.com",
+        "status": 200,
+        "decision_source": "STATIC_TRUST_LAYER",
+        "ml_invoked": false,
+        "latency": 0.0626671314239502,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "https://www.microsoft.com",
+        "status": 200,
+        "decision_source": "STATIC_TRUST_LAYER",
+        "ml_invoked": false,
+        "latency": 0.058037519454956055,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "github.com",
+        "status": 200,
+        "decision_source": "STATIC_TRUST_LAYER",
+        "ml_invoked": false,
+        "latency": 0.05898141860961914,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "https://github.com",
+        "status": 200,
+        "decision_source": "STATIC_TRUST_LAYER",
+        "ml_invoked": false,
+        "latency": 0.058001041412353516,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "https://www.github.com",
+        "status": 200,
+        "decision_source": "STATIC_TRUST_LAYER",
+        "ml_invoked": false,
+        "latency": 0.058989763259887695,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "apple.com",
+        "status": 200,
+        "decision_source": "STATIC_TRUST_LAYER",
+        "ml_invoked": false,
+        "latency": 0.05801534652709961,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "https://apple.com",
+        "status": 200,
+        "decision_source": "STATIC_TRUST_LAYER",
+        "ml_invoked": false,
+        "latency": 0.05899357795715332,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "https://www.apple.com",
+        "status": 200,
+        "decision_source": "STATIC_TRUST_LAYER",
+        "ml_invoked": false,
+        "latency": 0.058001041412353516,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "amazon.com",
+        "status": 200,
+        "decision_source": "STATIC_TRUST_LAYER",
+        "ml_invoked": false,
+        "latency": 0.06101059913635254,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "https://amazon.com",
+        "status": 200,
+        "decision_source": "STATIC_TRUST_LAYER",
+        "ml_invoked": false,
+        "latency": 0.05901145935058594,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "https://www.amazon.com",
+        "status": 200,
+        "decision_source": "STATIC_TRUST_LAYER",
+        "ml_invoked": false,
+        "latency": 0.06102442741394043,
+        "passed": true,
+        "errors": []
+      }
+    ]
+  },
+  "static_trust_negative": {
+    "passed": 11,
+    "failed": 0,
+    "tests": [
+      {
+        "url": "google.com/about",
+        "status": 200,
+        "decision_source": "ML_MODEL",
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "google.com/login",
+        "status": 200,
+        "decision_source": "ML_MODEL",
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "google.com?test=1",
+        "status": 200,
+        "decision_source": "ML_MODEL",
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "google.com#section",
+        "status": 200,
+        "decision_source": "ML_MODEL",
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "google.com:8080",
+        "status": 400,
+        "decision_source": null,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "google.com.attacker.com",
+        "status": 200,
+        "decision_source": "ML_MODEL",
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "attacker-google.com",
+        "status": 200,
+        "decision_source": "ML_MODEL",
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "google.com@attacker.com",
+        "status": 200,
+        "decision_source": "ML_MODEL",
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "www.www.google.com",
+        "status": 200,
+        "decision_source": "ML_MODEL",
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "xn--google-8m.com",
+        "status": 200,
+        "decision_source": "ML_MODEL",
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "192.168.1.1",
+        "status": 400,
+        "decision_source": null,
+        "passed": true,
+        "errors": []
+      }
+    ]
+  },
+  "ml_regression": {
+    "passed": 3,
+    "failed": 0,
+    "tests": [
+      {
+        "url": "https://www.example.com",
+        "status": 200,
+        "decision_source": "ML_MODEL",
+        "ml_invoked": true,
+        "latency": 3.1942059993743896,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "http://test.com/path/to/resource",
+        "status": 200,
+        "decision_source": "ML_MODEL",
+        "ml_invoked": true,
+        "latency": 0.06801033020019531,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "url": "random-domain-name-testing.xyz",
+        "status": 200,
+        "decision_source": "ML_MODEL",
+        "ml_invoked": true,
+        "latency": 0.7404065132141113,
+        "passed": true,
+        "errors": []
+      }
+    ]
+  },
+  "api_schema": {
+    "passed": 1,
+    "failed": 0,
+    "tests": []
+  }
+}

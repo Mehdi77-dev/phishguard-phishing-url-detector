@@ -1,0 +1,38 @@
+# Environment variables & secrets (keep .env local only)
+.env
+.env.*
+!.env.example
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+venv/
+.venv/
+env/
+
+# Frontend dependencies & build artifacts
+phishguard-dashboard/node_modules/
+phishguard-dashboard/dist/
+phishguard-dashboard/dist-ssr/
+
+# Local SQLite database, runtime logs & audit trails
+auth.db
+*.log
+*.err
+phishguard_audit*.jsonl
+phishguard_audit_corrupted_records.txt
+
+# Heavy experimentation checkpoints (3.5+ GB), backups & scratch envs
+experiments/
+backup_*/
+temporary_clean_environment/
+
+# Large datasets & non-production model binaries
+*.csv
+*.parquet
+*.pkl
+*.zip
+*.joblib
+!phishguard_inference/artifacts/phishguard_c2_final.joblib

@@ -1,0 +1,271 @@
+{
+  "row_counts": {
+    "dev_raw": 405756,
+    "dev_v2": 405756,
+    "test_raw": 101440,
+    "test_v2": 101440
+  },
+  "preservation": {
+    "dev_url_match": true,
+    "dev_label_match": true,
+    "test_url_match": true,
+    "test_label_match": true
+  },
+  "dev_nans": {
+    "url_length": 0,
+    "has_at_symbol": 0,
+    "having_IP_Address": 0,
+    "Shortining_Service": 0,
+    "Prefix_Suffix": 0,
+    "is_https": 0,
+    "Entropy_Score": 0,
+    "Sub_Domains": 0,
+    "Suspicious_Words": 0
+  },
+  "dev_infs": {
+    "url_length": 0,
+    "Entropy_Score": 0
+  },
+  "test_nans": {
+    "url_length": 0,
+    "has_at_symbol": 0,
+    "having_IP_Address": 0,
+    "Shortining_Service": 0,
+    "Prefix_Suffix": 0,
+    "is_https": 0,
+    "Entropy_Score": 0,
+    "Sub_Domains": 0,
+    "Suspicious_Words": 0
+  },
+  "test_infs": {
+    "url_length": 0,
+    "Entropy_Score": 0
+  },
+  "discrete_dist": {
+    "has_at_symbol": {
+      "-1": 404237,
+      "1": 1519
+    },
+    "having_IP_Address": {
+      "-1": 402811,
+      "1": 2945
+    },
+    "Shortining_Service": {
+      "-1": 405257,
+      "1": 499
+    },
+    "Prefix_Suffix": {
+      "-1": 376045,
+      "1": 29711
+    },
+    "is_https": {
+      "1": 405749,
+      "-1": 7
+    },
+    "Sub_Domains": {
+      "-1": 379811,
+      "1": 25945
+    },
+    "Suspicious_Words": {
+      "-1": 383168,
+      "1": 22588
+    }
+  },
+  "continuous_dist": {
+    "url_length": {
+      "min": 1.0,
+      "max": 2307.0,
+      "mean": 51.52544386281411,
+      "median": 41.0,
+      "std": 43.11014907797304
+    },
+    "Entropy_Score": {
+      "min": 0.0,
+      "max": 7.5041,
+      "mean": 4.163048969824229,
+      "median": 4.1552,
+      "std": 0.4059949318329609
+    }
+  },
+  "parsing_impact": {
+    "having_IP_Address": {
+      "old_dist": {
+        "-1": 405753,
+        "1": 3
+      },
+      "new_dist": {
+        "-1": 402811,
+        "1": 2945
+      },
+      "changed_count": 2942,
+      "changed_pct": 0.7250662960005521
+    },
+    "Shortining_Service": {
+      "old_dist": {
+        "-1": 405750,
+        "1": 6
+      },
+      "new_dist": {
+        "-1": 405257,
+        "1": 499
+      },
+      "changed_count": 505,
+      "changed_pct": 0.12445903449363657
+    },
+    "Prefix_Suffix": {
+      "old_dist": {
+        "-1": 405738,
+        "1": 18
+      },
+      "new_dist": {
+        "-1": 376045,
+        "1": 29711
+      },
+      "changed_count": 29693,
+      "changed_pct": 7.3179447746921795
+    },
+    "is_https": {
+      "old_dist": {
+        "1": 405749,
+        "-1": 7
+      },
+      "new_dist": {
+        "1": 405749,
+        "-1": 7
+      },
+      "changed_count": 0,
+      "changed_pct": 0.0
+    },
+    "Sub_Domains": {
+      "old_dist": {
+        "-1": 405739,
+        "1": 17
+      },
+      "new_dist": {
+        "-1": 379811,
+        "1": 25945
+      },
+      "changed_count": 25928,
+      "changed_pct": 6.390047220497047
+    }
+  },
+  "semantic_examples": [
+    {
+      "url_length": 10,
+      "has_at_symbol": -1,
+      "having_IP_Address": -1,
+      "Shortining_Service": -1,
+      "Prefix_Suffix": -1,
+      "is_https": 1,
+      "Entropy_Score": 2.6464,
+      "Sub_Domains": -1,
+      "Suspicious_Words": -1,
+      "URL": "google.com"
+    },
+    {
+      "url_length": 18,
+      "has_at_symbol": -1,
+      "having_IP_Address": -1,
+      "Shortining_Service": -1,
+      "Prefix_Suffix": -1,
+      "is_https": -1,
+      "Entropy_Score": 3.5724,
+      "Sub_Domains": -1,
+      "Suspicious_Words": -1,
+      "URL": "https://google.com"
+    },
+    {
+      "url_length": 18,
+      "has_at_symbol": -1,
+      "having_IP_Address": -1,
+      "Shortining_Service": -1,
+      "Prefix_Suffix": -1,
+      "is_https": 1,
+      "Entropy_Score": 3.6144,
+      "Sub_Domains": -1,
+      "Suspicious_Words": -1,
+      "URL": "http://example.com"
+    },
+    {
+      "url_length": 22,
+      "has_at_symbol": -1,
+      "having_IP_Address": -1,
+      "Shortining_Service": -1,
+      "Prefix_Suffix": -1,
+      "is_https": 1,
+      "Entropy_Score": 3.7544,
+      "Sub_Domains": 1,
+      "Suspicious_Words": -1,
+      "URL": "sub.domain.example.com"
+    },
+    {
+      "url_length": 11,
+      "has_at_symbol": -1,
+      "having_IP_Address": 1,
+      "Shortining_Service": -1,
+      "Prefix_Suffix": -1,
+      "is_https": 1,
+      "Entropy_Score": 2.2999,
+      "Sub_Domains": 1,
+      "Suspicious_Words": -1,
+      "URL": "192.168.1.1"
+    },
+    {
+      "url_length": 18,
+      "has_at_symbol": -1,
+      "having_IP_Address": 1,
+      "Shortining_Service": -1,
+      "Prefix_Suffix": -1,
+      "is_https": 1,
+      "Entropy_Score": 3.2391,
+      "Sub_Domains": 1,
+      "Suspicious_Words": -1,
+      "URL": "http://192.168.1.1"
+    },
+    {
+      "url_length": 11,
+      "has_at_symbol": -1,
+      "having_IP_Address": -1,
+      "Shortining_Service": 1,
+      "Prefix_Suffix": -1,
+      "is_https": 1,
+      "Entropy_Score": 3.0272,
+      "Sub_Domains": -1,
+      "Suspicious_Words": -1,
+      "URL": "bit.ly/test"
+    },
+    {
+      "url_length": 18,
+      "has_at_symbol": -1,
+      "having_IP_Address": -1,
+      "Shortining_Service": -1,
+      "Prefix_Suffix": -1,
+      "is_https": 1,
+      "Entropy_Score": 3.4613,
+      "Sub_Domains": 1,
+      "Suspicious_Words": -1,
+      "URL": "notbit.ly.evil.com"
+    },
+    {
+      "url_length": 16,
+      "has_at_symbol": -1,
+      "having_IP_Address": -1,
+      "Shortining_Service": -1,
+      "Prefix_Suffix": 1,
+      "is_https": 1,
+      "Entropy_Score": 3.5778,
+      "Sub_Domains": -1,
+      "Suspicious_Words": -1,
+      "URL": "example-site.com"
+    }
+  ],
+  "conflicting_url": {
+    "count": 2,
+    "labels": [
+      "good",
+      "bad"
+    ],
+    "good_count": 1,
+    "bad_count": 1
+  }
+}
